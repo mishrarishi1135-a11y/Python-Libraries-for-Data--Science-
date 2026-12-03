@@ -2,9 +2,6 @@ import streamlit as st
 import random
 import time
 st.title("🎲 Real Rolling Dice")
-if st.button("Roll Dice"):
-    final = random.randint(1, 6)
-    st.success(f"You got: {final}")
 
 
 # Dice images (Screenshot se liye gaye exact links)
